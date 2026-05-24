@@ -407,6 +407,11 @@ GET /api/movies?page=0&size=10&sort=title,asc
 | *Matheus Marioto* | RM-560276 |
 | *Felipe Anselmo* | RM-560661 |
 
+---
+🎥 Vídeo de Demonstração
+
+▶️ [Assistir no YouTube](https://www.youtube.com/watch?v=Fgp4Nu9vgz4)
+
 **Turma:** 2TDS — FIAP  
 **Challenge:** Oracle — Rock New Ventures  
 **Sprint:** 3 e 4
